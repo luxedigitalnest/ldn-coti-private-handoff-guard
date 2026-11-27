@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-27",
+  "method": "Read-only RPC via Opera browser from COTI testnet explorer; equivalent deployment checks to local CLI",
+  "rpc": "https://testnet.coti.io/rpc",
+  "status": "rpc_preflight_ok",
+  "chainId": 7082400,
+  "contract": "0xa4C514225Db5B8AE6eF1548d4CE912234A7CD954",
+  "codeBytes": 10753,
+  "codeSha256": "81b7fb35d174e76d6adec40c4906a87a7ebbe8b6d209ed895c225710eb75b9d3",
+  "limitations": "Not a live encrypted send, not a deployment by this project. Local Node RPC still failed; browser read-only check independently succeeded."
+}
