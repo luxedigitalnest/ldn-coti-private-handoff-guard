@@ -12,7 +12,7 @@ Node.js 22+ (no npm dependencies).
 
 ## Evidence — 2026-11-27
 
-All 17 local tests passed. The official COTI testnet explorer independently identifies the documented address as PrivateMessaging: https://testnet.cotiscan.io/address/0xa4C514225Db5B8AE6eF1548d4CE912234A7CD954 . Local live RPC call failed with "fetch failed"; no live CLI integration or encrypted send has been demonstrated. Source and test files published byte-identical to the tested local files.
+All 17 local tests passed. The official COTI testnet explorer independently identifies the documented address as PrivateMessaging: https://testnet.cotiscan.io/address/0xa4C514225Db5B8AE6eF1548d4CE912234A7CD954 . Local live RPC call failed with "fetch failed"; an equivalent read-only browser RPC check subsequently succeeded (chain ID 7082400, contract bytecode 10,753 bytes; see `evidence/testnet-readonly-2026-11-27.json`). The local CLI network path and encrypted send remain unverified. Source and test files published byte-identical to the tested local files.
 
 ## Limitations and intended next milestone
 
